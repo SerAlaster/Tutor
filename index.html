@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page__content">
+    <header class="header">
+      <a class="brand" href="#top">
+        <img src="./assets/Ellipse.svg" alt="" aria-hidden="true">
+        <span class="brand__text">AI</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a class="header__link" href="#top">Главная</a>
+        <a class="header__link" href="#benefits">Преимущества</a>
+      </nav>
+
+      <button class="header__button js-open-modal" type="button">Получить доступ</button>
+
+      <button
+        class="header__menu-toggle js-menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Открыть меню"
+      >
+        <img src="./assets/Burger.svg" alt="" aria-hidden="true">
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span class="hero__title-gradient">Нейросеть</span>
+            <span class="hero__title-solid">может все!</span>
+          </h1>
+          <p class="hero__text">Мы уже живем в этой удивительной реальности</p>
+          <button class="button button--primary" type="button">Погрузиться в новый мир</button>
+        </div>
+
+        <div class="hero__visual">
+          <img src="./assets/design.png" alt="Иллюстрация нейросети">
+        </div>
+      </section>
+
+      <section class="benefits" id="benefits">
+        <span class="benefits__bg-text">Преимущества</span>
+        <div class="benefits__head">
+          <h2 class="benefits__title">Преимущества курса</h2>
+          <p class="benefits__text">
+            Поможем создать
+            <span>корректный промт</span>,
+            чтобы вы получили максимально корректный вариант под ваши нужды!
+          </p>
+        </div>
+
+        <div class="benefits__grid">
+          <article class="benefits__card">
+            <img src="./assets/Goal.svg" alt="" aria-hidden="true">
+            <h3>Хотите открыть бизнес?</h3>
+            <p>Нейросеть поможет составить бизнес-план, рассчитать расходы, нарисовать логотип, найти место получше и станет вашим главным деловым партнером.</p>
+          </article>
+
+          <article class="benefits__card">
+            <img src="./assets/Suitcase.svg" alt="" aria-hidden="true">
+            <h3>Мечтаете об отпуске?</h3>
+            <p>Нейросеть поможет найти место по вашим запросам, выбрать наилучший сезон, собрать чемодан, подсказать где остановиться и сделать ваш отпуск незабываемым.</p>
+          </article>
+
+          <article class="benefits__card">
+            <img src="./assets/Check list.svg" alt="" aria-hidden="true">
+            <h3>Вы студент и нуждаетесь в помощи в учебе?</h3>
+            <p>Нет проблем! Нейросеть — ваш лучший друг, который поможет написать курсовую, решить сложный тест и подготовиться к экзаменам.</p>
+          </article>
+
+          <article class="benefits__card">
+            <img src="./assets/Mental health.svg" alt="" aria-hidden="true">
+            <h3>Интересует здоровый образ жизни?</h3>
+            <p>Нейросеть поделится советами по сбалансированному питанию, безопасным тренировкам и поддержке мотивации.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="mobile-menu-overlay js-menu-scrim" hidden></div>
+
+  <aside class="mobile-menu js-mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__head">
+      <a class="brand mobile-menu__brand" href="#top">
+        <img src="./assets/Ellipse.svg" alt="" aria-hidden="true">
+        <span class="brand__text">AI</span>
+      </a>
+      <button class="mobile-menu__close js-menu-close" type="button" aria-label="Закрыть меню">
+        <img src="./assets/close.svg" alt="" aria-hidden="true">
+      </button>
+    </div>
+
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a class="mobile-menu__link" href="#top">Главная</a>
+      <a class="mobile-menu__link" href="#benefits">Преимущества</a>
+    </nav>
+
+    <button class="button button--primary mobile-menu__button js-open-modal" type="button">Получить доступ</button>
+  </aside>
+
+  <div class="modal js-modal" hidden>
+    <div class="modal__scrim js-modal-scrim"></div>
+    <section class="promo" aria-modal="true" role="dialog" aria-labelledby="promo-title">
+      <button class="promo__close js-modal-close" type="button" aria-label="Закрыть уведомление">
+        <img src="./assets/close.svg" alt="" aria-hidden="true">
+      </button>
+      <h2 class="promo__title" id="promo-title">Овладей нейросетями!</h2>
+      <p class="promo__text">Получи в подарок доступ ко всем курсам</p>
+      <img class="promo__image" src="./assets/promo_mob.png" alt="Подарочные коробки">
+      <form class="promo__form js-promo-form" novalidate>
+        <input class="promo__input js-promo-input" type="email" placeholder="Введите e-mail" name="email" autocomplete="email">
+        <p class="promo__error js-promo-error" aria-live="polite"></p>
+        <button class="button button--primary promo__button" type="submit">Получить доступ</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
